@@ -1,0 +1,20 @@
+.owner-offer{display:grid;gap:14px;padding:clamp(16px,3vw,26px);border:1px solid currentColor;min-width:0;background:transparent;color:inherit}
+.owner-offer>*{min-width:0}.owner-offer h3{font-family:inherit;font-size:clamp(1.45rem,2.7vw,2.1rem);line-height:1.17;margin:0;letter-spacing:-.025em}
+.owner-offer .offer-description,.owner-offer .offer-small{font-size:.88rem;margin:0;line-height:1.55;opacity:.9}
+.owner-offer label,.owner-offer legend{display:block;font-size:.95rem;font-weight:700;margin:0 0 6px}
+.owner-offer input,.owner-offer select,.owner-offer textarea{color:inherit;background:transparent;border:1px solid currentColor;font:inherit;border-radius:0;padding:12px;min-height:48px;width:100%;box-sizing:border-box}
+.owner-offer textarea{min-height:100px;resize:vertical}.owner-offer select option{color:#171717;background:#f7f5f0}
+.owner-offer .offer-choices{display:grid;grid-template-columns:1fr;gap:8px;margin:0}.owner-offer fieldset{border:0;margin:0;padding:0}
+.owner-offer .offer-choices label{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 10px;border:1px solid currentColor;margin:0;font-weight:400;cursor:pointer}
+.owner-offer .offer-choices input{width:18px;height:18px;min-height:0;accent-color:#8ba692}
+.owner-offer .offer-action{display:flex;justify-content:center;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #f3efe7;background:#f3efe7;color:#222;font:700 .95rem/1.4 Manrope,Arial,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:transform .19s ease}
+.owner-offer .offer-action:hover{transform:translateY(-2px)}.owner-offer .offer-action:active{transform:scale(.98)}
+.owner-offer .offer-result{border-top:1px solid currentColor;padding-top:14px;display:grid;gap:10px;outline:none}
+.owner-offer .offer-result textarea{height:170px;min-height:100px;font-size:.83rem;white-space:pre-wrap}
+.owner-offer .offer-result-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.owner-offer .offer-result-actions button{grid-column:1/-1;border:1px solid currentColor;background:transparent;color:inherit}
+.owner-offer .offer-result [role=status]{font-size:.85rem;font-weight:700;margin:0}
+.owner-offer [hidden]{display:none!important}
+.owner-offer input:focus-visible,.owner-offer button:focus-visible,.owner-offer a:focus-visible,.owner-offer select:focus-visible,.owner-offer textarea:focus-visible{outline:3px solid #b8c995;outline-offset:3px}
+@media(max-width:420px){.owner-offer .offer-result-actions{grid-template-columns:1fr}.owner-offer{padding:16px}}
+@media(prefers-reduced-motion:reduce){.owner-offer .offer-action{transition:none}}
